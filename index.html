@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The personal portfolio of Utkarsh — student, aspiring entrepreneur and lifelong learner.">
+<meta name="theme-color" content="#0b1f3a">
+<title>Utkarsh | Personal Portfolio</title>
+<style>
+:root{--navy:#174a78;--navy2:#2d6fa8;--blue:#4d91ca;--ice:#eaf5ff;--ink:#19344d;--muted:#647b91;--white:#fff;--line:#d9e9f6;--gold:#a9c9e5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#f7f9fc;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(12px);color:var(--navy);border-bottom:1px solid var(--line)}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:850;letter-spacing:.16em;font-size:1.15rem}.brand span{color:#4d91ca}.links{display:flex;gap:27px;align-items:center;font-size:.9rem;color:#456987}.links a:hover{color:#174a78}.menu{display:none;background:none;border:1px solid #b7d3eb;color:#174a78;padding:8px 11px;border-radius:9px}
+.hero{background:radial-gradient(circle at 82% 18%,#d7ecff 0,transparent 38%),linear-gradient(120deg,#f7fbff,#e5f2ff);color:#174a78;padding:90px 0 86px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;gap:10px;align-items:center;color:#4d7fae;text-transform:uppercase;letter-spacing:.18em;font-size:.72rem;font-weight:750}.eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}h1{font-size:clamp(3rem,7vw,5.6rem);line-height:1.02;letter-spacing:-.055em;margin:22px 0 14px}.hero h1 span{color:#4d91ca}.tagline{font-size:clamp(1.2rem,2vw,1.55rem);font-weight:550;color:#24577f;margin:0 0 20px}.intro{color:#526f8b;max-width:570px;font-size:1.02rem}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:8px;font-weight:700;font-size:.9rem;transition:.2s}.btn-primary{background:#174a78;color:#fff}.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px #0003}.btn-outline{border:1px solid #8db6d8;color:#174a78}.portrait-wrap{justify-self:center;position:relative;width:min(330px,80%)}.portrait{aspect-ratio:4/5;border:1px solid #b7d3eb;border-radius:180px 180px 22px 22px;background:linear-gradient(145deg,#ffffff,#d9edff);display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:22px 22px 0 rgba(77,145,202,.12)}.portrait img{width:100%;height:100%;object-fit:cover;display:none}.portrait .placeholder{text-align:center;color:#355577;padding:25px}.placeholder svg{width:58px;height:58px;margin-bottom:12px}.placeholder strong{display:block;font-size:1rem}.placeholder small{display:block;margin-top:5px;font-size:.78rem}.upload{display:inline-block;margin-top:15px;padding:9px 12px;border:1px solid #9cb4ce;border-radius:7px;background:#fff;color:#17385d;font-size:.8rem;font-weight:700;cursor:pointer}.upload input{display:none}.portrait-note{position:absolute;bottom:20px;left:-35px;background:#ffffff;color:var(--navy);padding:12px 16px;border-radius:9px;box-shadow:0 10px 30px #0002;font-size:.78rem;font-weight:750;letter-spacing:.04em}
+section{padding:83px 0}.section-label{color:var(--blue);font-size:.73rem;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.section-title{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.04em;color:var(--navy);margin:10px 0 16px}.section-lead{color:var(--muted);max-width:680px;margin:0}.about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:60px;align-items:start}.quote{padding:27px;border-left:3px solid var(--gold);background:white;border-radius:0 12px 12px 0;color:#29435f;font-size:1.1rem;font-weight:600}.about-copy p{color:#536477;margin-top:0}.mini-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:28px}.stat{padding:17px;background:white;border:1px solid var(--line);border-radius:11px}.stat strong{display:block;color:var(--navy);font-size:1.05rem}.stat span{font-size:.78rem;color:var(--muted)}
+.soft{background:#f0f7fd}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}.card{background:white;border:1px solid var(--line);border-radius:13px;padding:23px 20px;min-height:190px;transition:.2s}.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px #17385d12}.icon{width:43px;height:43px;display:grid;place-items:center;border-radius:11px;background:#e8f1fb;color:#245b91;font-size:1.2rem}.card h3{color:var(--navy);font-size:1.02rem;margin:17px 0 7px}.card p{font-size:.86rem;color:var(--muted);margin:0}
+.goals{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.goal-list{display:grid;gap:13px}.goal{display:flex;gap:13px;align-items:flex-start;background:white;border:1px solid var(--line);border-radius:10px;padding:14px}.check{flex:0 0 25px;height:25px;border-radius:50%;display:grid;place-items:center;background:#e5f0fb;color:#245b91;font-weight:900}.goal span{font-size:.93rem;color:#3d5065}
+.contact{background:linear-gradient(120deg,#dceeff,#eef7ff);color:#174a78;text-align:center;padding:75px 0}.contact .section-label{color:#4d91ca}.contact h2{color:white}.contact p{color:#526f8b;max-width:600px;margin:0 auto 24px}.contact .btn{background:#ffffff;color:var(--navy)}
+footer{background:#eaf4fc;color:#607b95;padding:23px 0;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.foot strong{color:#174a78;letter-spacing:.12em}
+@media(max-width:850px){.hero-grid{grid-template-columns:1fr .7fr;gap:25px}.cards{grid-template-columns:repeat(2,1fr)}.about-grid{gap:30px}.portrait-note{left:-18px}}
+@media(max-width:650px){.wrap{width:min(100% - 32px,560px)}.nav{height:66px}.menu{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;background:#ffffff;padding:18px 22px 22px;flex-direction:column;align-items:flex-start;gap:15px}.links.open{display:flex}.hero{padding:62px 0 60px}.hero-grid{grid-template-columns:1fr}.portrait-wrap{width:230px;margin:15px auto 0}.portrait-note{left:-25px}.hero-copy{text-align:center}.hero-copy .eyebrow{justify-content:center}.intro{margin-left:auto;margin-right:auto}.actions{justify-content:center}section{padding:62px 0}.about-grid,.goals{grid-template-columns:1fr;gap:25px}.mini-stats{grid-template-columns:1fr 1fr 1fr}.cards{gap:11px}.card{padding:18px 15px;min-height:180px}.section-title{font-size:2.25rem}}
+@media(max-width:390px){.cards{grid-template-columns:1fr}.mini-stats{grid-template-columns:1fr}.portrait-wrap{width:205px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">UTKARSH<span>.</span></a>
+  <button class="menu" id="menuBtn" aria-label="Toggle navigation">Menu ☰</button>
+  <nav class="links" id="navLinks" aria-label="Main navigation">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#interests">Interests</a><a href="#goals">Goals</a><a href="#contact">Contact</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <div class="eyebrow">Personal Portfolio</div>
+    <h1>Hi, I'm <span>Utkarsh.</span></h1>
+    <p class="tagline">Building my future. One step at a time.</p>
+    <p class="intro">An ambitious student with a growing interest in business, entrepreneurship, technology and innovation. I believe in learning continuously and turning ideas into meaningful action.</p>
+    <div class="actions"><a class="btn btn-primary" href="#about">Discover my journey&nbsp; ↗</a><a class="btn btn-outline" href="#interests">Explore my interests</a></div>
+  </div>
+  <div class="portrait-wrap">
+    <div class="portrait" id="portrait">
+      <div class="placeholder" id="placeholder">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="8" r="4"/><path d="M4 21c.7-4.2 3.4-6.3 8-6.3s7.3 2.1 8 6.3"/></svg>
+        <strong>Your photograph goes here</strong><small>Choose a clear, professional portrait</small>
+        <label class="upload">Upload photo<input type="file" id="photoInput" accept="image/*"></label>
+      </div>
+      <img id="profilePhoto" alt="Utkarsh's profile portrait">
+    </div>
+    <div class="portrait-note">DREAM&nbsp; · &nbsp;LEARN&nbsp; · &nbsp;BUILD</div>
+  </div>
+</div></section>
+
+<section id="about"><div class="wrap about-grid">
+  <div><div class="section-label">01 / About</div><h2 class="section-title">A little about me.</h2><div class="quote">“Big goals begin with curiosity, consistency and the courage to start.”</div></div>
+  <div class="about-copy"><p>Hello, I'm Utkarsh. I'm a student who enjoys thinking about how ideas become real projects, how businesses solve problems and how people create positive change.</p><p>I'm at the beginning of my journey. Right now, my focus is on building knowledge, developing useful skills and staying open to new experiences. This portfolio is a place to introduce myself and document the interests and goals that motivate me.</p>
+    <div class="mini-stats"><div class="stat"><strong>Curious</strong><span>Always learning</span></div><div class="stat"><strong>Ambitious</strong><span>Thinking ahead</span></div><div class="stat"><strong>Growing</strong><span>Step by step</span></div></div>
+  </div>
+</div></section>
+
+<section class="soft" id="interests"><div class="wrap">
+  <div class="section-label">02 / What inspires me</div><h2 class="section-title">My interests.</h2><p class="section-lead">A few areas I'm excited to explore, learn about and understand more deeply.</p>
+  <div class="cards">
+    <article class="card"><div class="icon">↗</div><h3>Business &amp; Entrepreneurship</h3><p>Learning how businesses work, grow and create value for people.</p></article>
+    <article class="card"><div class="icon">✧</div><h3>Technology &amp; Innovation</h3><p>Exploring new ideas and the ways technology can shape tomorrow.</p></article>
+    <article class="card"><div class="icon">◇</div><h3>Financial Education</h3><p>Building a foundation in money management and investing concepts.</p></article>
+    <article class="card"><div class="icon">◎</div><h3>Personal Growth</h3><p>Improving communication, creativity, discipline and confidence.</p></article>
+  </div>
+</div></section>
+
+<section id="goals"><div class="wrap goals">
+  <div><div class="section-label">03 / Looking ahead</div><h2 class="section-title">My goals &amp; vision.</h2><p class="section-lead">I know that progress takes time. I'm focused on learning the fundamentals and taking thoughtful steps towards the future I want to build.</p></div>
+  <div class="goal-list">
+    <div class="goal"><div class="check">✓</div><span>Build a strong understanding of business and entrepreneurship.</span></div>
+    <div class="goal"><div class="check">✓</div><span>Strengthen my communication and leadership skills.</span></div>
+    <div class="goal"><div class="check">✓</div><span>Explore technology, innovation and creative ideas.</span></div>
+    <div class="goal"><div class="check">✓</div><span>Keep learning, stay disciplined and create something meaningful.</span></div>
+  </div>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+  <div class="section-label">04 / Say hello</div><h2 class="section-title">Thanks for visiting.</h2>
+  <p>This is the beginning of my journey. I'm always happy to learn, exchange ideas and discover new perspectives.</p>
+  <a class="btn" href="#home">Back to top ↑</a>
+</div></section>
+</main>
+<footer><div class="wrap foot"><strong>UTKARSH.</strong><span>Personal portfolio · Dream. Learn. Build. Grow.</span><span>© <span id="year"></span> Utkarsh</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.getElementById('photoInput').addEventListener('change',e=>{
+ const file=e.target.files&&e.target.files[0]; if(!file)return;
+ if(!file.type.startsWith('image/'))return;
+ const reader=new FileReader(); reader.onload=()=>{const img=document.getElementById('profilePhoto');img.src=reader.result;img.style.display='block';document.getElementById('placeholder').style.display='none';};reader.readAsDataURL(file);
+});
+</script>
+</body>
+</html>
